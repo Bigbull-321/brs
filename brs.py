@@ -12,8 +12,8 @@ from openpyxl.styles import Font, Alignment
 
 
 st.set_page_config(
-    page_title="Finance Excel Tools",
-    page_icon="📊",
+    page_title="BRS Tools",
+    page_icon="",
     layout="wide"
 )
 
