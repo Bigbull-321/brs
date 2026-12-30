@@ -17,7 +17,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("Finance Excel Tools")
+st.title("BRS Tools")
 st.write("Choose a tool below to get started.")
 
 tab1, tab2 = st.tabs([
